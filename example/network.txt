@@ -1,0 +1,1 @@
+Ein Netzwerk verbindet Computer. TCP ermöglicht zuverlässige Kommunikation.
